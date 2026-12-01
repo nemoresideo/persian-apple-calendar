@@ -5,7 +5,7 @@
     "url_template": "https://timestamp.ir/events-list/{year}",
     "reference_note": "1405 official calendar is published by the Calendar Center, Institute of Geophysics, University of Tehran."
   },
-  "synced_at_utc": "2026-11-01T09:16:23Z",
+  "synced_at_utc": "2026-12-01T02:33:31Z",
   "synced_years": [
     1405,
     1406,
@@ -770,6 +770,14 @@
     },
     {
       "year": 1405,
+      "month": 8,
+      "day": 28,
+      "status": "غیرتعطیل",
+      "calendar": "شمسی",
+      "title": "روز آرایشگر"
+    },
+    {
+      "year": 1405,
       "month": 9,
       "day": 1,
       "status": "غیرتعطیل",
@@ -827,6 +835,14 @@
     {
       "year": 1405,
       "month": 9,
+      "day": 21,
+      "status": "غیرتعطیل",
+      "calendar": "شمسی",
+      "title": "روز خیاط"
+    },
+    {
+      "year": 1405,
+      "month": 9,
       "day": 22,
       "status": "غیرتعطیل",
       "calendar": "قمری",
@@ -854,7 +870,7 @@
       "day": 30,
       "status": "غیرتعطیل",
       "calendar": "شمسی",
-      "title": "شب یلدا"
+      "title": "شب یلدا - شب چله"
     },
     {
       "year": 1405,
@@ -1819,6 +1835,14 @@
     {
       "year": 1406,
       "month": 8,
+      "day": 28,
+      "status": "غیرتعطیل",
+      "calendar": "شمسی",
+      "title": "روز آرایشگر"
+    },
+    {
+      "year": 1406,
+      "month": 8,
       "day": 29,
       "status": "غیرتعطیل",
       "calendar": "قمری",
@@ -1884,6 +1908,14 @@
       "year": 1406,
       "month": 9,
       "day": 21,
+      "status": "غیرتعطیل",
+      "calendar": "شمسی",
+      "title": "روز خیاط"
+    },
+    {
+      "year": 1406,
+      "month": 9,
+      "day": 21,
       "status": "تعطیل",
       "calendar": "قمری",
       "title": "ولادت امام علی (ع) (روز پدر)"
@@ -1910,7 +1942,7 @@
       "day": 30,
       "status": "غیرتعطیل",
       "calendar": "شمسی",
-      "title": "شب یلدا"
+      "title": "شب یلدا - شب چله"
     },
     {
       "year": 1406,
@@ -2869,6 +2901,14 @@
       "month": 8,
       "day": 28,
       "status": "غیرتعطیل",
+      "calendar": "شمسی",
+      "title": "روز آرایشگر"
+    },
+    {
+      "year": 1407,
+      "month": 8,
+      "day": 28,
+      "status": "غیرتعطیل",
       "calendar": "قمری",
       "title": "ولادت امام محمد باقر (ع)"
     },
@@ -2939,6 +2979,14 @@
     {
       "year": 1407,
       "month": 9,
+      "day": 21,
+      "status": "غیرتعطیل",
+      "calendar": "شمسی",
+      "title": "روز خیاط"
+    },
+    {
+      "year": 1407,
+      "month": 9,
       "day": 22,
       "status": "غیرتعطیل",
       "calendar": "قمری",
@@ -2966,7 +3014,7 @@
       "day": 30,
       "status": "غیرتعطیل",
       "calendar": "شمسی",
-      "title": "شب یلدا"
+      "title": "شب یلدا - شب چله"
     },
     {
       "year": 1407,
@@ -3931,6 +3979,14 @@
     {
       "year": 1408,
       "month": 8,
+      "day": 28,
+      "status": "غیرتعطیل",
+      "calendar": "شمسی",
+      "title": "روز آرایشگر"
+    },
+    {
+      "year": 1408,
+      "month": 8,
       "day": 30,
       "status": "تعطیل",
       "calendar": "قمری",
@@ -4005,6 +4061,14 @@
       "month": 9,
       "day": 21,
       "status": "غیرتعطیل",
+      "calendar": "شمسی",
+      "title": "روز خیاط"
+    },
+    {
+      "year": 1408,
+      "month": 9,
+      "day": 21,
+      "status": "غیرتعطیل",
       "calendar": "قمری",
       "title": "ولادت حضرت ابوالفضل (ع) و روز جانباز"
     },
@@ -4038,7 +4102,7 @@
       "day": 30,
       "status": "غیرتعطیل",
       "calendar": "شمسی",
-      "title": "شب یلدا"
+      "title": "شب یلدا - شب چله"
     },
     {
       "year": 1408,
@@ -4987,6 +5051,14 @@
     {
       "year": 1409,
       "month": 8,
+      "day": 28,
+      "status": "غیرتعطیل",
+      "calendar": "شمسی",
+      "title": "روز آرایشگر"
+    },
+    {
+      "year": 1409,
+      "month": 8,
       "day": 30,
       "status": "غیرتعطیل",
       "calendar": "قمری",
@@ -5075,6 +5147,14 @@
     {
       "year": 1409,
       "month": 9,
+      "day": 21,
+      "status": "غیرتعطیل",
+      "calendar": "شمسی",
+      "title": "روز خیاط"
+    },
+    {
+      "year": 1409,
+      "month": 9,
       "day": 25,
       "status": "غیرتعطیل",
       "calendar": "شمسی",
@@ -5086,7 +5166,7 @@
       "day": 30,
       "status": "غیرتعطیل",
       "calendar": "شمسی",
-      "title": "شب یلدا"
+      "title": "شب یلدا - شب چله"
     },
     {
       "year": 1409,
@@ -6053,6 +6133,14 @@
       "month": 8,
       "day": 28,
       "status": "غیرتعطیل",
+      "calendar": "شمسی",
+      "title": "روز آرایشگر"
+    },
+    {
+      "year": 1410,
+      "month": 8,
+      "day": 28,
+      "status": "غیرتعطیل",
       "calendar": "قمری",
       "title": "ولادت حضرت ابوالفضل (ع) و روز جانباز"
     },
@@ -6115,6 +6203,14 @@
     {
       "year": 1410,
       "month": 9,
+      "day": 21,
+      "status": "غیرتعطیل",
+      "calendar": "شمسی",
+      "title": "روز خیاط"
+    },
+    {
+      "year": 1410,
+      "month": 9,
       "day": 25,
       "status": "غیرتعطیل",
       "calendar": "شمسی",
@@ -6126,7 +6222,7 @@
       "day": 30,
       "status": "غیرتعطیل",
       "calendar": "شمسی",
-      "title": "شب یلدا"
+      "title": "شب یلدا - شب چله"
     },
     {
       "year": 1410,
@@ -6322,5 +6418,5 @@
     }
   ],
   "holiday_count": 177,
-  "event_count": 788
+  "event_count": 800
 }
